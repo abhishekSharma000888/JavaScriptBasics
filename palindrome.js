@@ -9,6 +9,6 @@ for(let num of numbers){
     if(isPalindrome){
         console.log(num + " :is Palindrome");
     } else {
-        console.log(num + " :is not a Palindrome");
+        console.log(num + " :is not a nonPalindrome");
     }
 }

@@ -1,12 +1,13 @@
 const str = "Automation Testing";
-let vowels = 0;
-let consonants = 0;
-for (const ch of str.toLowerCase()) {
-    if ("aeiou".includes(ch)) {
-        vowels++;
-    } else if (ch >= "a" && ch <= "z") {
-        consonants++;
+let vowel = 0;
+let consonant = 0;
+
+for(let ch of str){
+    if('aeiou'.includes(ch.toLowerCase())) {
+        vowel++;
+    } else if(ch.toLowerCase() !== ' '){
+        consonant ++;
     }
 }
-console.log("Vowels:", vowels);
-console.log("Consonants:", consonants);
+console.log(vowel + " count of vowels");
+console.log(consonant + " count of consonant");
