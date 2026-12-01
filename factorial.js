@@ -1,7 +1,8 @@
-const num = 5;
-let fact = 1;
-
-for(let i= num; i>=1; i--){
-    fact = fact * i;
+const numbers = [5,7,6];
+for(let num of numbers) {
+    let fact = 1;
+    for(let i=num; i>0; i--){
+        fact = fact*i;
+    }
+    console.log(fact + "factorial of the number: " + num );
 }
-console.log("The factorial of num is: "+ fact);

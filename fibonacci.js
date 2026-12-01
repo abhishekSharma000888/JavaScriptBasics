@@ -1,7 +1,8 @@
 
 let first = 0;
 let second = 1;
-for(let i=1; i<=10; i++){
+let maxAttempt = 5;
+for(let i=0; i<maxAttempt; i++){
     console.log(first);
     let next = first + second;
     first = second;
