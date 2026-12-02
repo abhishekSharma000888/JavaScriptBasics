@@ -4,7 +4,7 @@ let countConsonants = 0;
 
 for(let ch of str){
     ch = ch.toLowerCase();
- if(ch === ("a" || "e" || "i" ||"o"||"u")){
+ if(ch ==="a" || ch ==="e" || ch ==="i" || ch ==="o" || ch ==="u"){
         countVowels ++;
     } else if(ch ===" "){
         continue;
